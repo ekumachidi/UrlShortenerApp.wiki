@@ -1,0 +1,5 @@
+- Visit the homepage
+- Enter the URL to be Shortened
+    - Get a Shortened URL
+    - Create a background task to fetch page title
+- Clicks on Top Visited pages link
